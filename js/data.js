@@ -40,7 +40,6 @@ const FABRIC_GALLERY_IMAGES = [
   "Catalogo/imagenes/telas/bd23bebd-5159-4f30-af8e-3b2caef0d1bb.webp",
   "Catalogo/imagenes/telas/bdfca0d0-5b18-4b7f-af05-2988f8f7aa3d.webp",
   "Catalogo/imagenes/telas/ead873ac-54bd-4189-af05-9df19398ec01.webp",
-  "Catalogo/imagenes/telas/watermarked_img_1040529976409067252.webp",
   "Catalogo/imagenes/telas/watermarked_img_3074393967307659272.webp",
   "Catalogo/imagenes/telas/6e073e11-204a-4e42-96a5-81c955ee346a.png",
   "Catalogo/imagenes/telas/546e02f2-e673-4fe7-a46f-a8042a5066be.png",
@@ -89,7 +88,7 @@ const ROOF_AUTO_IMAGES = [
 
 const LONA_IMAGES = [
   { src: "Catalogo/imagenes/lonas/lona-plastico-roja.png", name: "Lona de plástico" },
-  { src: "Catalogo/imagenes/lonas/lona-sombrilla-verde.png", name: "Lona sombrilla verde" }
+  { src: "Catalogo/imagenes/lonas/lona-sombrilla-azul.png", name: "Lona sombrilla azul" }
 ];
 
 const THREAD_40_IMAGES = [
@@ -147,7 +146,6 @@ const CUERINA_IMAGES = [
   { src: "Catalogo/imagenes/cuerinas/REF3126.png", name: "REF 3126" },
   { src: "Catalogo/imagenes/cuerinas/REF3144.png", name: "REF 3144" },
   { src: "Catalogo/imagenes/cuerinas/REF3343.png", name: "REF 3343" },
-  { src: "Catalogo/imagenes/cuerinas/REF4438.png", name: "REF 4438" },
   { src: "Catalogo/imagenes/cuerinas/REF5115.png", name: "REF 5115" },
   { src: "Catalogo/imagenes/cuerinas/REF6626.png", name: "REF 6626" },
   { src: "Catalogo/imagenes/cuerinas/cuerina-topo-claro.png", name: "Topo claro" },
