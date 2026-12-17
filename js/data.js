@@ -44,7 +44,13 @@ const FABRIC_GALLERY_IMAGES = [
   "Catalogo/imagenes/telas/6e073e11-204a-4e42-96a5-81c955ee346a.png",
   "Catalogo/imagenes/telas/546e02f2-e673-4fe7-a46f-a8042a5066be.png",
   "Catalogo/imagenes/telas/7735140c-4193-4bba-b7e7-37e1e7d0fae1.webp",
-  "Catalogo/imagenes/telas/b51a978b-36b0-49dd-a067-c4f0b64ac3e0.webp"
+  "Catalogo/imagenes/telas/b51a978b-36b0-49dd-a067-c4f0b64ac3e0.webp",
+  "Catalogo/imagenes/telas/tela-nueva-01.png",
+  "Catalogo/imagenes/telas/tela-nueva-02.png",
+  "Catalogo/imagenes/telas/tela-nueva-03.png",
+  "Catalogo/imagenes/telas/tela-nueva-04.png",
+  "Catalogo/imagenes/telas/tela-nueva-05.png",
+  "Catalogo/imagenes/telas/tela-nueva-06.png"
 ];
 
 const VINYL_NORMAL_IMAGES = [
